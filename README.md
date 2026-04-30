@@ -45,6 +45,22 @@ These files are pre-rendered with built-in silence. By playing a single "long" f
 
 ---
 
+**File:** *motivation_d1h_g1m_No001.mp3*<br>
+**Gap Length:** 1 minute<br>
+**Duration:** 1 hour<br>
+**Work Used:**<br>
+1. [Motivational Corporate - Short](https://pixabay.com/music/corporate-motivational-corporate-short-110681/) by [LiteSaturation](https://pixabay.com/users/litesaturation-17654080/)
+
+---
+
+**File:** *inspiration_d1h_g1m_No001.mp3*<br>
+**Gap Length:** 5 minutes<br>
+**Duration:** 1 hour<br>
+**Work Used:**<br>
+1. [Inspiring Technology Corporate Motivational](https://pixabay.com/music/corporate-inspiring-technology-corporate-motivational-143015/) by [Universfield](https://pixabay.com/users/universfield-28281460/)
+
+---
+
 ## Licensing & Credits
 
 The notification sounds in this repository are created by combining and processing audio assets originally sourced from [Pixabay](https://pixabay.com).
